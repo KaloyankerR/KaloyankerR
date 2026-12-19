@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-label="retro-computer-website: A 3D retro computer you can type into: a UNIX shell, file system and markdown renderer.">
+<rect x="6.5" y=".5" width="587" height="259" rx="24" fill="#333333" stroke="#333333"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#F9F9F9">
+<text x="38" y="48" font-size="12" letter-spacing="1.5" fill-opacity=".7">02 · PERSONAL SITE</text>
+<text x="38" y="90" font-size="28">retro-computer-website</text>
+<text x="38" y="132" font-size="17" fill-opacity=".85">A 3D retro computer you can type into: a UNIX</text><text x="38" y="156" font-size="17" fill-opacity=".85">shell, file system and markdown renderer.</text><text x="38" y="212" font-size="12" letter-spacing="1.5" fill-opacity=".7">STACK</text><text x="38" y="234" font-size="15">TypeScript · Three.js</text><text x="308" y="212" font-size="12" letter-spacing="1.5" fill-opacity=".7">FOCUS</text><text x="308" y="234" font-size="15">shell · fs · text layout</text>
+</g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-label="fnol-pipeline: Turns a customer's first damage report into facts a claims handler can check in seconds.">
+<rect x="6.5" y=".5" width="587" height="259" rx="24" fill="#E85002" stroke="#333333"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#F9F9F9">
+<text x="38" y="48" font-size="12" letter-spacing="1.5" fill-opacity=".7">01 · GRADUATION PROJECT @ FADATA</text>
+<text x="38" y="90" font-size="28">fnol-pipeline</text>
+<text x="38" y="132" font-size="17" fill-opacity=".85">Turns a customer's first damage report into</text><text x="38" y="156" font-size="17" fill-opacity=".85">facts a claims handler can check in seconds.</text><text x="38" y="212" font-size="12" letter-spacing="1.5" fill-opacity=".7">STACK</text><text x="38" y="234" font-size="15">Python · LLMs · Langfuse</text><text x="308" y="212" font-size="12" letter-spacing="1.5" fill-opacity=".7">FOCUS</text><text x="308" y="234" font-size="15">redaction · grounding · evals</text>
+</g></svg>
